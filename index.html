@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schmidt Klimatechnik GmbH | Bewahren Sie einen kühlen Kopf</title>
+    
+    <!-- Fonts: Playfair Display für den Luxus-Look, Outfit für Modernität -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Alpine.js für Interaktivität -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#001f3f', // Sehr dunkles Blau wie in der Vorlage
+                        accent: '#00b4d8',  // Ice Blue
+                        gold: '#c5a059',    // Gold-Akzent für Icons/Labels
+                        'bg-light': '#fcfcfc',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        [x-cloak] { display: none !important; }
+        .quote-box {
+            box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+        }
+        .letter-spacing-widest {
+            letter-spacing: 0.3em;
+        }
+    </style>
+</head>
+<body class="font-sans text-primary bg-bg-light antialiased">
+
+    <!-- Header / Navigation -->
+    <nav class="py-6 px-6 lg:px-16 flex justify-between items-center bg-white sticky top-0 z-50">
+        <div class="flex items-center gap-3">
+            <i data-lucide="snowflake" class="text-accent w-6 h-6"></i>
+            <span class="font-serif font-bold text-2xl tracking-tight">Schmidt Klimatechnik</span>
+        </div>
+        
+        <div class="hidden md:flex items-center gap-12 text-[11px] uppercase font-bold tracking-[0.2em]">
+            <a href="#konzept" class="hover:text-gold transition-colors">Konzept</a>
+            <a href="#loesungen" class="hover:text-gold transition-colors">Lösungen</a>
+            <a href="#erlebnis" class="hover:text-gold transition-colors">Erlebnis</a>
+            <a href="#kontakt" class="border border-primary px-10 py-3 hover:bg-primary hover:text-white transition-all">Anfrage</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Split Layout) -->
+    <section class="flex flex-col lg:flex-row min-h-[90vh]">
+        <!-- Left: Text Content -->
+        <div class="lg:w-5/12 flex flex-col justify-center px-8 sm:px-16 lg:px-24 py-20">
+            <p class="text-gold font-bold text-[10px] uppercase letter-spacing-widest mb-10">Neufahrn von seiner leisesten Seite</p>
+            <h1 class="font-serif text-6xl md:text-8xl leading-[0.9] mb-12">
+                Stille ist<br>der neue<br><span class="italic">Luxus.</span>
+            </h1>
+            <p class="text-gray-500 text-lg mb-12 max-w-md leading-relaxed">
+                Entdecken Sie das richtige Klima für jede Temperatur ohne Motorenlärm. Unsere hocheffizienten Systeme gleiten lautlos durch Ihren Alltag.
+            </p>
+            <div class="flex items-center gap-10">
+                <a href="#loesungen" class="text-xs font-bold uppercase tracking-widest border-b-2 border-primary pb-1 hover:text-gold hover:border-gold transition-all">Lösungen entdecken</a>
+                <a href="#" class="flex items-center gap-3 text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-primary transition-colors">
+                    <i data-lucide="play-circle" class="w-5 h-5"></i> Video ansehen
+                </a>
+            </div>
+        </div>
+
+        <!-- Right: Image & Quote -->
+        <div class="lg:w-7/12 relative">
+            <img src="https://www.schmidt-klimatechnik.de/images/s/c/h/m/i/schmidt-klimatechnik-firma-aussen-bfc1bb6b.jpg?g-eec53981" 
+                 alt="Schmidt Klimatechnik Gebäude" 
+                 class="w-full h-full object-cover"
+                 referrerpolicy="no-referrer">
+            
+            <!-- Floating Quote Box -->
+            <div class="absolute bottom-16 left-12 right-12 md:right-auto md:w-[420px] bg-white p-12 quote-box">
+                <p class="font-serif italic text-xl text-primary mb-6 leading-relaxed">
+                    "Ein magisches Erlebnis. Man hört nur das sanfte Flüstern der kühlen Luft."
+                </p>
+                <p class="text-[10px] uppercase font-bold tracking-widest text-gray-400">— Schmidt Klimatechnik</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- USP Section -->
+    <section id="konzept" class="py-32 px-4 bg-white">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-24 text-center">
+            <div class="flex flex-col items-center">
+                <i data-lucide="leaf" class="text-gold w-8 h-8 mb-8"></i>
+                <h3 class="text-xl font-bold mb-4">0% Emission</h3>
+                <p class="text-gray-400 text-sm leading-relaxed max-w-xs">Kein CO2, kein Feinstaub. Wir nutzen ausschließlich die Kraft modernster Inverter-Technik.</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <i data-lucide="volume-x" class="text-gold w-8 h-8 mb-8"></i>
+                <h3 class="text-xl font-bold mb-4">100% Stille</h3>
+                <p class="text-gray-400 text-sm leading-relaxed max-w-xs">Unsere Systeme arbeiten lautlos. Perfekt für erholsamen Schlaf und konzentriertes Arbeiten.</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <i data-lucide="award" class="text-gold w-8 h-8 mb-8"></i>
+                <h3 class="text-xl font-bold mb-4">Zertifiziert</h3>
+                <p class="text-gray-400 text-sm leading-relaxed max-w-xs">Meisterarbeit seit über 15 Jahren. Unsere Technik erfüllt höchste Sicherheitsstandards.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Fleet Section -->
+    <section id="loesungen" class="py-24 px-6 lg:px-16">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="font-serif text-5xl mb-20 border-b border-gray-100 pb-8">Unsere Lösungen</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                <!-- Large Card (Top Left) -->
+                <div class="md:col-span-8 relative h-[550px] group overflow-hidden rounded-sm">
+                    <img src="https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&q=80&w=1200" alt="Premium Klima" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-12 left-12 text-white">
+                        <p class="text-[10px] uppercase font-bold tracking-[0.3em] mb-4">Das Flaggschiff</p>
+                        <h3 class="font-serif text-4xl mb-4">Split-System „Hermine“</h3>
+                        <p class="text-white/70 text-sm max-w-sm">Flüsterleise Kühlung für bis zu 5 Räume. Ideal für private Wohnhäuser.</p>
+                    </div>
+                </div>
+
+                <!-- Small Card (Top Right) -->
+                <div class="md:col-span-4 relative h-[550px] group overflow-hidden rounded-sm">
+                    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=800" alt="Wärmepumpen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-12 left-12 text-white">
+                        <h3 class="font-serif text-3xl mb-2">Wärmepumpen</h3>
+                        <p class="text-white/70 text-sm">Nachhaltiges Heizen & Kühlen.</p>
+                    </div>
+                </div>
+
+                <!-- Small Card (Bottom Left) -->
+                <div class="md:col-span-4 relative h-[450px] group overflow-hidden rounded-sm">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&q=80&w=800" alt="Gewerbe" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-12 left-12 text-white">
+                        <h3 class="font-serif text-3xl mb-2">Gewerbe-Kälte</h3>
+                        <p class="text-white/70 text-sm">Präzision für Industrie & Handel.</p>
+                    </div>
+                </div>
+
+                <!-- Light Blue Box (Bottom Right) -->
+                <div class="md:col-span-8 bg-[#e8f4f9] flex flex-col justify-center p-12 lg:p-20 rounded-sm">
+                    <h3 class="font-serif text-4xl mb-8">Individuelle Planung</h3>
+                    <p class="text-gray-500 mb-12 max-w-lg leading-relaxed">Wir planen Ihr Klima-Konzept inklusive Montage und Servicepersonal. Wir gestalten Ihre Route ganz nach Ihren Wünschen.</p>
+                    <a href="#kontakt" class="inline-block border border-primary px-12 py-4 text-xs font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-all self-start">Jetzt anfragen</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section (Dark Blue) -->
+    <section id="erlebnis" class="bg-primary text-white py-32 px-6 lg:px-16">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-24">
+            <div class="lg:w-1/2">
+                <h2 class="font-serif text-5xl mb-16 leading-tight">Ein Erlebnis für<br>alle Sinne.</h2>
+                
+                <div class="space-y-16">
+                    <div class="flex gap-10">
+                        <span class="text-white/20 font-bold text-xs mt-2">01</span>
+                        <div>
+                            <h4 class="font-bold text-lg mb-3 tracking-wide">Panoramablick</h4>
+                            <p class="text-white/50 text-sm leading-relaxed">Dezente Innengeräte und Glasfronten für die beste Sicht auf Ihr Interieur.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-10">
+                        <span class="text-white/20 font-bold text-xs mt-2">02</span>
+                        <div>
+                            <h4 class="font-bold text-lg mb-3 tracking-wide">Reine Luft</h4>
+                            <p class="text-white/50 text-sm leading-relaxed">Vom Pollenfilter bis zum exklusiven Luftreiniger – alles ist möglich.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-10">
+                        <span class="text-white/20 font-bold text-xs mt-2">03</span>
+                        <div>
+                            <h4 class="font-bold text-lg mb-3 tracking-wide">Barrierefrei</h4>
+                            <p class="text-white/50 text-sm leading-relaxed">Unsere gesamte Technik ist für einfachste Steuerung zugänglich und zertifiziert.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lg:w-1/2">
+                <div class="rounded-[80px] overflow-hidden shadow-2xl transform rotate-1">
+                    <img src="https://images.unsplash.com/photo-1558389186-438424b00a32?auto=format&fit=crop&q=80&w=1000" alt="Klima Detail" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-24 px-6 lg:px-16 bg-white">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-20">
+            <div class="md:col-span-2">
+                <div class="flex items-center gap-3 mb-10">
+                    <i data-lucide="snowflake" class="text-accent w-5 h-5"></i>
+                    <span class="font-serif font-bold text-xl tracking-tight">Schmidt Klimatechnik</span>
+                </div>
+                <p class="text-gray-400 text-sm leading-relaxed max-w-sm mb-10">
+                    Wir freuen uns darauf, Sie an Bord begrüßen zu dürfen. Kontaktieren Sie uns für individuelle Anfragen oder Buchungen.
+                </p>
+                <div class="flex gap-6">
+                    <a href="#" class="text-primary hover:text-gold transition-colors"><i data-lucide="mail" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h5 class="text-[10px] uppercase font-bold tracking-widest text-gray-300 mb-10">Standorte</h5>
+                <p class="text-sm text-primary leading-loose">
+                    Wilpertingerstraße 8<br>
+                    85375 Neufahrn<br><br>
+                    Servicegebiet:<br>
+                    Ganz Bayern
+                </p>
+            </div>
+
+            <div>
+                <h5 class="text-[10px] uppercase font-bold tracking-widest text-gray-300 mb-10">Kontakt</h5>
+                <p class="text-sm text-primary leading-loose">
+                    +49 8165 / 9998658<br>
+                    info@schmidt-klimatechnik.de
+                </p>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto mt-32 pt-10 border-t border-gray-50 text-center">
+            <p class="text-[10px] uppercase font-bold tracking-[0.4em] text-gray-300">© 2024 Schmidt Klimatechnik GmbH — Pionier der Klimatechnik</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
